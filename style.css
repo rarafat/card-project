@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+}
+
+body {
+    width: 100vw;
+    height: 100vh; 
+
+    background-color: #eeedf2;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    width: 600px;
+    background-color: #fcfcfc;
+    display: flex;
+    align-items: center;
+    border-radius: 40px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+
+}
+
+.imageBox img {
+    width: 200px;
+
+}
+
+
+
+
+.addBox .textBox .textdata1 {
+    font-size: 32px;
+    font-weight: 600;
+
+}
+
+.addBox .textBox .textdata2 {
+    font-size: 18px;
+    font-weight: normal;
+    color: #7d7d7d;
+
+}
+
+
+.addBox .btnBox {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    margin-top: 15px;
+
+
+}
+
+.addBox .btnBox p {
+    color: #8b8c8e;
+    font-size: 16px;
+    font-weight: 600;
+    font-size: 20px;
+
+}
+
+.addBox .btnBox button {
+    color: white;
+    background-color: black;
+    padding: 3px 10px;
+    border-radius: 15px;
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+
+}
